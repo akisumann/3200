@@ -5,8 +5,8 @@ type: concept
 status: wip
 aliases: [三年課程]
 tags: [教育, 日本]
-related: [concept:taimashi-school, concept:battle, concept:jugu, concept:grades, concept:taimashi, concept:relics, faction:reimusho]
-updated: 2026-09-07
+related: [event:belzebub-war, concept:taimashi-school, concept:battle, concept:jugu, concept:grades, concept:taimashi, concept:relics, faction:reimusho]
+updated: 2026-12-11
 ---
 
 ## 概要
@@ -167,6 +167,8 @@ updated: 2026-09-07
 **専門分野の例。** 対怪異戦闘／条件戦・領域攻略／**問答戦・契約破り**／封印術／広域結界補修／地脈・霊脈管理／呪具加工／空核制作／霊力充填管理／高位札補助／妖怪契約実務／土地神・協力妖怪対応／霊障医療補助／浄化・後遺症管理／超常事故調査／民間企業霊障対応／公職退魔師試験対策／旧家・古社継承実務／研究・解析補助。
 
 **授業の中身が、社会の実態そのものになる。** 霊務省と地区霊務局の実務構造、公職退魔師の業務と責任、民間退魔業の実態、**B級退魔師の広域機動労働とブラック化**、C級専門家の現場責任、**退魔師の労働問題**、民間委託と保険と補償、地域社会との利害調整、海外超常社会との違い、重大事件史、**C級以降の専門家戦**、条件遮断、領域脱出、撤退判断、**戦闘後の消失反応と残留物確認**、事件後処理と責任分界、**卒業後進路と現場倫理。**
+
+**重大事件史の代表例がベルゼブブ戦役。** 題材と扱い方は事件ファイルの側にまとめてある（→ [[event:belzebub-war]] の「授業での扱い」）。
 
 **目的は、強い敵と戦うことではない。**
 

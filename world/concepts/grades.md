@@ -6,7 +6,7 @@ status: wip
 aliases: [A級, B級, C級, D級, E級, F級]
 tags: [体系, 制度]
 related: [concept:powers, char:yakushiji-nagi, concept:jugu, faction:reimusho, concept:relics, event:belzebub-war, concept:supernatural-war, concept:kami, concept:a-rank]
-updated: 2026-09-10
+updated: 2026-12-11
 ---
 
 ## 概要
@@ -308,6 +308,8 @@ A級退魔師がどのくらい強いかは**普通に大々的に言う**し、
 #### 区分が作られた理由
 
 **それ以前、A級の上に当たるものは半ば疑問視されていた。** 神話、宗教伝承、古代の封印記録、地方の口承に断片的に残ってはいるが、**近代国家体制の下で実際に噴き上がった例が無かった。** **だから段を切る必要が無かった。**
+
+**議論そのものはあった。** 「真の伝承は別枠にしよう」という考えと「いや、いらんやろ」という考えがあり、**主流は後者だった。** 欧州聖庁がベルゼブブ戦役の最中に「特殊A級案件」として認定したのは、その議論の中にあった呼び方による（→ [[event:belzebub-war]]）。**国際等級の一段になったのは、戦役の後。**
 
 **それを実例にしたのが [[event:belzebub-war]]。** 国家級の超常災害、広域の概念侵食、A級戦力の大量投入、文明圏の危機。**欧州は勝ったが、超常戦力を大きく削られた。**
 
